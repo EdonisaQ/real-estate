@@ -1,10 +1,59 @@
 {
-    "properties": [
-        { "id": 1, "title": "Modern Apartment", "price": 120000 },
-        { "id": 2, "title": "Cozy House", "price": 95000 }
-    ],
-    "users": [
-        { "id": 1, "name": "Alice" },
-        { "id": 2, "name": "Bob" }
-    ]
+  "users": [
+    {
+      "fullName": "edonisa",
+      "email": "edonisaqerimi1@gmail.com",
+      "password": "aedfrhg",
+      "id": "oFiXi1ilugU"
+    },
+    {
+      "fullName": "",
+      "email": "",
+      "password": "",
+      "id": "yQ51B19iuMk"
+    },
+    {
+      "fullName": "",
+      "email": "",
+      "password": "",
+      "id": "mgimclzFCOk"
+    },
+    {
+      "fullName": "",
+      "email": "",
+      "password": "",
+      "id": "zsEm_aBR8ig"
+    },
+    {
+      "fullName": "",
+      "email": "",
+      "password": "",
+      "id": "ZVWRkMAyljk"
+    },
+    {
+      "fullName": "edonisa",
+      "email": "edonisaqerimi1@gmail.com",
+      "password": "wsdqews",
+      "id": "nRCRb0YosTU"
+    },
+    {
+      "fullName": "f",
+      "email": "sdgv",
+      "password": "gds",
+      "id": "ZfID5Sr2ylI"
+    },
+    {
+      "fullName": "t",
+      "email": "edonisaqerimi1@gmail.com",
+      "password": "tfh",
+      "id": "VSU7Tv4g6Zw"
+    },
+    {
+      "fullName": "f",
+      "email": "dfb",
+      "password": "fdb",
+      "id": "2b8Ms_zwZBs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
